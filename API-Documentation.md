@@ -1,6 +1,6 @@
 # Basic Information
 
-  - Base API URL: <https://api.grip.caida.org/v1/>
+  - Base API URL: <https://api.grip.caida.org/dev/>
   - Current Prototype Web Interface:
     <https://grip-dev.caida.org>
 
